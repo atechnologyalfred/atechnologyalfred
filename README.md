@@ -20,12 +20,12 @@ Here are some projects I'm working on:
 - **Project One:** Note taking application with message feature between user and admin, cloudinary and anthentication and authorization.
   - Technologies: React, Node.js, MongoDB
   - Live Demo: [View Project](#)
-  - Source Code: [GitHub Repository](#)
+  - Source Code: https://github.com/atechnologyalfred/note-taking-application
 
 - **Project Two:** Customer support ticketing.
   - Technologies: React, Node.js
   - Live Demo: [View Project](#)
-  - Source Code: [GitHub Repository](#)
+  - Source Code: https://github.com/atechnologyalfred/customer-support-ticketing-37
 
 ### 📚 Currently Learning
 
